@@ -225,7 +225,7 @@ dl.facts dt{color:var(--muted)}dl.facts dd{margin:0;min-width:0}
 <header class="site">
   <h1>kappa 扭客研究站</h1>
   <p class="sub">線材種類與並列方式對扭擺扭力係數之影響研究：研究網站、比賽紀錄與資料</p>
-  <div class="chips"><span class="chip">物理與天文學科</span><span class="chip">高級中等學校組</span><span class="chip">旺宏科學獎 SA25-782</span><span class="chip">最後更新 2026-10-31</span></div>
+  <div class="chips"><span class="chip">物理與天文學科</span><span class="chip">高級中等學校組</span><span class="chip">旺宏科學獎 SA25-782</span><span class="chip">最後更新 2026-12-20</span></div>
 </header>
 </div>
 
@@ -316,6 +316,17 @@ dl.facts dt{color:var(--muted)}dl.facts dd{margin:0;min-width:0}
     <h2>分析筆記</h2>
     <p>逐一驗算三份說明書的數字時發現的問題與結果。</p>
     <div class="entry">
+      <div class="top"><span class="ver">筆記 5</span><h3>目前版本的已知問題，比賽後修正</h3><span class="pill doing">待修正</span></div>
+      <p>115 學年校內科展的成果書與海報沿用旺宏版內容，先不更動。以下問題比賽後再改：</p>
+      <ul>
+        <li><strong>聖維南理論值：</strong>「高估 5～67 倍」是用錯 G 算出來的。改用厚度 0.4 mm、G ≈ 6.33×10⁶ N/m² 後，緞帶 A～E 的實測／理論比值是 <span class="mono">0.50、1.00、1.75、3.99、7.11</span>，比筆記 4 的數值更準確。</li>
+        <li><strong>實驗條件：</strong>線長應為 50 cm、每組重複 3 次、緞帶厚度 0.4 mm，器材表的「繡線」就是棉線。</li>
+        <li><strong>雙線並列公式的適用範圍：</strong>並列的鋼絲、銅線實測 κ 約為公式的 67～269 倍，公式只適合玉線、棉線這類軟線。</li>
+        <li><strong>原始紀錄：</strong>每次量測的數值沒有保存，只有平均週期，所以無法計算標準差。</li>
+      </ul>
+      <p>量測到的平均週期與實測 κ 沒有改變；實驗四的比值 0.72～1.59 和「雙線並列比聖維南更吻合」的結論也不受影響。</p>
+    </div>
+    <div class="entry">
       <div class="top"><span class="ver">筆記 4</span><h3>旺宏版表 4-2-1：聖維南理論 κ 用錯 G</h3><span class="pill doing">待修正</span></div>
       <p>表中理論 κ 是用舊的 G ≈ 1.11×10⁸ 算的，應該改用實驗一量到的緞帶 G = 3.269×10⁶。修正後實測／理論為 <span class="mono">0.50、1.00、1.75、3.96、7.08</span>，代表聖維南理論其實<strong>低估</strong>寬緞帶，不是說明書寫的「高估 67 倍～5 倍」。這個結果反而更支持雙線並列的結論。</p>
     </div>
@@ -354,6 +365,10 @@ dl.facts dt{color:var(--muted)}dl.facts dd{margin:0;min-width:0}
   <section class="view pane" id="view-changelog" hidden>
     <h2>更新紀錄</h2>
     <p>這個網站本身的修改紀錄。</p>
+    <div class="entry">
+      <div class="top"><span class="ver">2026-12-20</span><h3>記錄目前版本的已知問題</h3></div>
+      <ul><li>分析筆記新增筆記 5：比賽後要修正的項目</li><li>目前進度：新增與更新「賽後修正」待辦</li><li>說明書、海報與研究數據未更動</li></ul>
+    </div>
     <div class="entry">
       <div class="top"><span class="ver">2026-12-20</span><h3>上傳校內科展展板海報</h3></div>
       <ul><li>新增 docs/yphs-115-poster.pdf（直式半開 54.5 × 78.8 cm）</li><li>115 學年校內科展條目加入海報連結與進度</li><li>目前進度：「製作展板海報」改為完成，更新下一步</li></ul>
